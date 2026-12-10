@@ -29,20 +29,3 @@
    ```
 4. **授予辅助功能权限**：首次使用时，在 **系统设置 → 隐私与安全性 → 辅助功能** 中勾选 `AutoTyper`。
 
-## 从源码自行构建
-
-需要 macOS 14.0+ 及 Xcode Command Line Tools：
-
-```bash
-./Scripts/build_dmg.sh
-```
-
-构建完成后，安装包会生成在 `dist/AutoTyper-v1.0.dmg`。
-
-## 自动发版（GitHub Actions）
-
-本仓库已内置 `.github/workflows/release.yml`：今后只需推送版本标签（如 `git tag v1.1.0 && git push origin v1.1.0`），GitHub Actions 会自动在 macOS 云端编译打包 `.dmg` 并发布到 **Releases**。
-
-## License
-
-MIT
